@@ -1,0 +1,2 @@
+# JarvisA
+Türkçe ses özelliği
